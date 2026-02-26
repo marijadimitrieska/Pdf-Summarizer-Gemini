@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\marijaProjects\\PdfSummarizerGemini\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\services\\qdrantvectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\services\\qdrantvectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\services\\ragservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\services\\ragservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\services\\ivectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\services\\ivectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\models\\pdfchunkvector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\models\\pdfchunkvector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\pdfsummarizergemini.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\pdfsummarizergemini.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\models\\vectorchunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\models\\vectorchunk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\services\\ipdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\services\\ipdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\controllers\\geminicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\controllers\\geminicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\views\\gemini\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\views\\gemini\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\models\\questionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\models\\questionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\models\\questionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\models\\questionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\models\\embeddingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\models\\embeddingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|c:\\marijaprojects\\pdfsummarizergemini\\pdfsummarizergemini\\services\\inmemoryvectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE92A866-23B5-42CB-BC20-1109E42EC28D}|PdfSummarizerGemini\\PdfSummarizerGemini.csproj|solutionrelative:pdfsummarizergemini\\services\\inmemoryvectorstoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\appsettings.json",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\appsettings.json",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\appsettings.json",
+              "RelativeToolTip": "PdfSummarizerGemini\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-23T15:00:02.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QdrantVectorStoreService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\QdrantVectorStoreService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Services\\QdrantVectorStoreService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\QdrantVectorStoreService.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Services\\QdrantVectorStoreService.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:31:36.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RagService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\RagService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Services\\RagService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\RagService.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Services\\RagService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:36:37.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PdfService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\PdfService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Services\\PdfService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\PdfService.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Services\\PdfService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T11:25:46.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GeminiService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\GeminiService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Services\\GeminiService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\GeminiService.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Services\\GeminiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T13:25:06.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IVectorStoreService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\IVectorStoreService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Services\\IVectorStoreService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\IVectorStoreService.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Services\\IVectorStoreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T08:33:17.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PdfChunkVector.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Models\\PdfChunkVector.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Models\\PdfChunkVector.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Models\\PdfChunkVector.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Models\\PdfChunkVector.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T08:28:01.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PdfSummarizerGemini.csproj",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\PdfSummarizerGemini.csproj",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\PdfSummarizerGemini.csproj",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\PdfSummarizerGemini.csproj",
+              "RelativeToolTip": "PdfSummarizerGemini\\PdfSummarizerGemini.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-23T11:24:32.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VectorChunk.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Models\\VectorChunk.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Models\\VectorChunk.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Models\\VectorChunk.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Models\\VectorChunk.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:08:03.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GeminiController.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Controllers\\GeminiController.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Controllers\\GeminiController.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Controllers\\GeminiController.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Controllers\\GeminiController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwCwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:41:21.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IPdfService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\IPdfService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Services\\IPdfService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\IPdfService.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Services\\IPdfService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:19:11.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Views\\Gemini\\Index.cshtml",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Views\\Gemini\\Index.cshtml",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Views\\Gemini\\Index.cshtml",
+              "RelativeToolTip": "PdfSummarizerGemini\\Views\\Gemini\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-23T15:06:05.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuestionResponse.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Models\\QuestionResponse.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Models\\QuestionResponse.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Models\\QuestionResponse.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Models\\QuestionResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T11:28:22.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QuestionRequest.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Models\\QuestionRequest.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Models\\QuestionRequest.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Models\\QuestionRequest.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Models\\QuestionRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T11:28:23.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Program.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Program.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Program.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T11:53:54.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmbeddingModel.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Models\\EmbeddingModel.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Models\\EmbeddingModel.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Models\\EmbeddingModel.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Models\\EmbeddingModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:40:06.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InMemoryVectorStoreService.cs",
+              "DocumentMoniker": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\InMemoryVectorStoreService.cs",
+              "RelativeDocumentMoniker": "PdfSummarizerGemini\\Services\\InMemoryVectorStoreService.cs",
+              "ToolTip": "C:\\marijaProjects\\PdfSummarizerGemini\\PdfSummarizerGemini\\Services\\InMemoryVectorStoreService.cs",
+              "RelativeToolTip": "PdfSummarizerGemini\\Services\\InMemoryVectorStoreService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAuwDIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:10:42.717Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

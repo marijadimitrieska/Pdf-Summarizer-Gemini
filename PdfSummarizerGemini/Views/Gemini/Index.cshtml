@@ -1,0 +1,163 @@
+﻿@model List<PdfSummarizerGemini.Models.PdfDocument>
+@{
+    Layout = "_Layout";
+}
+
+<form asp-action="UploadFile" asp-controller="Gemini" method="POST" enctype="multipart/form-data">
+    <div class="form-group">
+        <label for="file">Прикачи документ</label>
+        <input type="file" name="file" id="file" value="Прикачи" class="form-control"/>
+    </div>
+    <div class="form-group mt-2">
+        <input type="submit" value="Зачувај" class="btn btn-primary" />
+    </div>
+</form>
+<div class="container mt-5">
+    @if(Model.Count == 0)
+    {
+        <p>Нема документи во директориумот: @ViewBag.PdfDirectory</p>
+    }
+    else
+    {
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <h5>Документи</h5>
+                    </div>
+                    <div class="list-group list-group-flush" id="pdfList">
+                        @foreach(var pdf in Model)
+                        {
+                            <a href="#" class="list-group-item list-group-item-action pdf-item" data-filename="@pdf.FileName">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h6 class="mb-1">@pdf.FileName</h6>
+                                </div>
+                                <small class="text-muted">@pdf.UploadDate.ToString("dd-MM-yyyy")</small>
+                            </a>
+                        }
+                    </div>
+                   
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <div class="card mb-3">
+                    <div class="card-header bg-success text-white">
+                        <h6>Резиме</h6>
+                    </div>
+                    <div class="card-body">
+                        <div id="summaryLoading" class="text-center d-none">
+                            <div class="spinner-border text-primary" role="status">
+                                <span class="visually-hidden">Се вчитува...</span>
+                            </div>
+                            <p class="mt-2">Генерирам резиме...</p>
+                        </div>
+                        <div id="summaryContent">
+                            <p class="text-muted">Изберете документ за резимирање</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header bg-info text-white">
+                        <h6>Прашање</h6>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <textarea class="form-control" id="questionInput" rows="3" placeholder="Постави прашање во врска со содржината на документот..."></textarea>
+                        </div>
+                        <button class="btn btn-primary" id="askButton" disabled>Постави прашање</button>
+                    </div>
+                    <div id="answerLoading" class="text-center d-none mt-3">
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="visually-hidden">Се вчитува...</span>
+                        </div>
+                        <p class="mt-2">Генерирам одговор...</p>
+                    </div> 
+                    <div id="answerContent" class="mt-3"></div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@section Scripts{
+    <script>
+        let selectedFileName = null;
+
+        $(document).ready(function(){
+            $('.pdf-item').click(function(e){
+                e.preventDefault();
+
+                $('.pdf-item').removeClass('active');
+                $(this).addClass('active');
+
+                selectedFileName = $(this).data('filename');
+                $('#askButton').prop('disabled', false);
+
+                loadSummary(selectedFileName);
+            });
+            $('#askButton').click(function(){
+                const question = $('#questionInput').val().trim();
+                if(question && selectedFileName){
+                    askQuestion(selectedFileName, question);
+                }
+            });
+        });
+
+        function loadSummary(fileName){
+            $('#summaryLoading').removeClass('d-none');
+            $('#summaryContent').html("");
+
+            $.ajax({
+                url: '@Url.Action("Summarize", "Gemini")',
+                method: 'POST',
+                data: {fileName : fileName},
+                success: function(response){
+                    $('#summaryLoading').addClass('d-none');
+                    if(response.success){
+                        $('#summaryContent').html('<div class="alert alert-success">' + response.summary.replace(/\n/g, '<br>') + '</div>');
+                    } else {
+                        $('#summaryContent').html('<div class="alert alert-danger">Грешка: ' + response.message + '</div>');
+                    }
+                        
+                }, 
+                error: function(){
+                    $('#summaryLoading').addClass('d-none');
+                    $('#summaryContent').html('<div class="alert alert-danger">Грешка при вчитување на серверот.</div>');
+                }
+            });
+        }
+
+        function askQuestion(fileName, question){
+            $('#answerLoading').removeClass('d-none');
+            $('#answerContent').html("");
+
+            $.ajax({
+                url: '@Url.Action("AnswerQuestion", "Gemini")',
+                method: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify({ fileName : fileName, question : question }),
+                success: function(response){
+                    $('#answerLoading').addClass('d-none');
+                    if(response.success){
+                        $('#answerContent').html(
+                            '<div class="card">' + 
+                            '<div class="card-body">' +
+                            '<h6 class="card-subtitle mb-2 text-muted">Прашање: </h6>' +  
+                            '<p class="card-text">' + question + '</p>' +
+                            '<h6 class="card-subtitle mb-3 text-muted mt-3">Одговор: </h6>' + 
+                            '<p class="card-text">' + response.answer.replace(/\n/g, '<br>') + '</p>' + 
+                            '</div></div>'
+                        );
+                    } else {
+                        $('#answerContent').html('<div class="alert alert-danger">Грешка: ' + response.message + '</div>');
+                    }
+                },
+                error: function(){
+                    $('#answerLoading').addClass('d-none');
+                    $('#answerContent').html('<div class="alert alert-danger">Грешка при вчитување на серверот.</div>');
+                }
+            });
+        }
+    </script>
+}
